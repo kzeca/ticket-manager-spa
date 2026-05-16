@@ -4,7 +4,7 @@ Um sistema simples e funcional para gerenciamento de tickets. A executa um CRUD 
 
 ## Deploy
 
-ticket-manager-spa.vercel.app
+[ticket-manager-spa.vercel.app](https://ticket-manager-spa.vercel.app/)
 
 ## Requisitos
 
