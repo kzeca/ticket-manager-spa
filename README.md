@@ -2,6 +2,10 @@
 
 Um sistema simples e funcional para gerenciamento de tickets. A executa um CRUD para o gerenciamento dos tickets.
 
+## Deploy
+
+ticket-manager-spa.vercel.app
+
 ## Requisitos
 
 - **Node.js**: v18 ou superior (recomendado v20+)
